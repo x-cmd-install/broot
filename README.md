@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,239 · **Forks**: 331 · **Open issues**: 834 · **Contributors**: 128
+- **Stars**: 13,249 · **Forks**: 331 · **Open issues**: 834 · **Contributors**: 128
 
 ## Totals (cumulative)
 
@@ -58,35 +58,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 0 | 1 | 0 | 7 |
-| last60d | 2026-10-01 | 2 | 2 | 2 | 3 | 2 | 33 |
-| 90d | 2026-09-01 | 5 | 5 | 2 | 6 | 6 | 59 |
-| last180d | 2026-06-03 | 7 | 29 | 3 | 16 | 6 | 152 |
-| 360d | 2025-12-05 | 14 | 52 | 5 | 34 | 9 | 220 |
-| last720d | 2024-12-10 | 36 | 106 | 5 | 106 | 26 | 435 |
+| 30d | 2026-11-01 | 1 | 0 | 0 | 1 | 0 | 7 |
+| last60d | 2026-10-02 | 2 | 2 | 2 | 3 | 2 | 33 |
+| 90d | 2026-09-02 | 5 | 5 | 2 | 6 | 3 | 59 |
+| last180d | 2026-06-04 | 7 | 29 | 2 | 16 | 6 | 152 |
+| 360d | 2025-12-06 | 14 | 52 | 5 | 34 | 9 | 220 |
+| last720d | 2024-12-11 | 36 | 106 | 5 | 106 | 26 | 435 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [broot_1.62.0.zip](https://github.com/Canop/broot/releases/download/v1.62.0/broot_1.62.0.zip) | 65.0 MiB | `other` |
-
-## Distribution status
-
-Reported by **104** distros on [repology.org](https://repology.org/project/broot). **23** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.60.2` | ⚠️ outdated |
-| Debian 14 | `1.60.2` | ⚠️ outdated |
-| Debian 13 | `1.46.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.55.0` | ⚠️ outdated |
-| Arch | `1.62.0` | ✅ latest |
-| Homebrew | `1.62.0` | ✅ latest |
-| Nix unstable | `1.61.0` | ⚠️ outdated |
-| Void | `1.56.2` | ⚠️ outdated |
-| Alpine edge | `1.62.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.62.0` | ✅ latest |
 
 ## Improve this data
 
@@ -97,4 +80,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:26:21Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:09:51Z._
