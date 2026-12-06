@@ -14,12 +14,12 @@ x install broot
 
 ## Code insight
 
-Total: **38,456** lines of code across **264** files in the top 5 languages.
+Total: **38,529** lines of code across **264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 36,278 | 1,017 | 1,987 | 239 |
-| Css | 704 | 20 | 42 | 3 |
+| Css | 777 | 12 | 43 | 3 |
 | Sh | 530 | 189 | 83 | 10 |
 | JavaScript | 440 | 11 | 13 | 3 |
 | Svg | 292 | 0 | 1 | 9 |
@@ -43,50 +43,33 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.62.0` (2026-11-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 13,292 · **Forks**: 336 · **Open issues**: 834 · **Contributors**: 128
+- **Stars**: 13,306 · **Forks**: 338 · **Open issues**: 834 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 291 · **Open PRs**: 9 · **Closed issues**: 740 · **Open issues**: 94 · **Commits**: 2173
+- **Releases**: 228 · **Merged PRs**: 291 · **Open PRs**: 8 · **Closed issues**: 740 · **Open issues**: 94 · **Commits**: 2174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 1 | 0 | 11 |
-| last60d | 2026-10-06 | 1 | 2 | 2 | 3 | 1 | 37 |
-| 90d | 2026-09-06 | 4 | 4 | 2 | 6 | 3 | 63 |
-| last180d | 2026-06-08 | 7 | 29 | 2 | 16 | 6 | 156 |
-| 360d | 2025-12-10 | 14 | 52 | 5 | 34 | 9 | 224 |
-| last720d | 2024-12-15 | 36 | 105 | 5 | 106 | 26 | 439 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 0 | 12 |
+| last60d | 2026-10-07 | 1 | 2 | 1 | 2 | 1 | 38 |
+| 90d | 2026-09-07 | 4 | 4 | 1 | 5 | 3 | 64 |
+| last180d | 2026-06-09 | 7 | 29 | 1 | 16 | 6 | 157 |
+| 360d | 2025-12-11 | 14 | 52 | 4 | 34 | 9 | 225 |
+| last720d | 2024-12-16 | 36 | 105 | 4 | 106 | 26 | 440 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [broot_1.62.0.zip](https://github.com/Canop/broot/releases/download/v1.62.0/broot_1.62.0.zip) | 65.0 MiB | `other` |
-
-## Distribution status
-
-Reported by **101** distros on [repology.org](https://repology.org/project/broot). **24** are ✅ on the latest upstream release, **70** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.60.2` | ⚠️ outdated |
-| Debian 14 | `1.60.2` | ⚠️ outdated |
-| Debian 13 | `1.46.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.55.0` | ⚠️ outdated |
-| Arch | `1.62.0` | ✅ latest |
-| Homebrew | `1.62.0` | ✅ latest |
-| Nix unstable | `1.61.0` | ⚠️ outdated |
-| Void | `1.56.2` | ⚠️ outdated |
-| Alpine edge | `1.62.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.62.0` | ✅ latest |
 
 ## Improve this data
 
@@ -97,4 +80,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:50Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:38:56Z._
