@@ -14,11 +14,11 @@ x install broot
 
 ## Code insight
 
-Total: **38,529** lines of code across **264** files in the top 5 languages.
+Total: **38,646** lines of code across **264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 36,278 | 1,017 | 1,987 | 239 |
+| Rust | 36,395 | 1,020 | 1,995 | 239 |
 | Css | 777 | 12 | 43 | 3 |
 | Sh | 530 | 189 | 83 | 10 |
 | JavaScript | 440 | 11 | 13 | 3 |
@@ -30,9 +30,9 @@ Overall score: **3.4 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 2/29 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.62.0` (2026-11-01)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 13,306 · **Forks**: 338 · **Open issues**: 834 · **Contributors**: 128
+- **Stars**: 13,329 · **Forks**: 338 · **Open issues**: 834 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 291 · **Open PRs**: 8 · **Closed issues**: 740 · **Open issues**: 94 · **Commits**: 2174
+- **Releases**: 228 · **Merged PRs**: 292 · **Open PRs**: 7 · **Closed issues**: 741 · **Open issues**: 93 · **Commits**: 2184
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 1 | 0 | 12 |
-| last60d | 2026-10-07 | 1 | 2 | 1 | 2 | 1 | 38 |
-| 90d | 2026-09-07 | 4 | 4 | 1 | 5 | 3 | 64 |
-| last180d | 2026-06-09 | 7 | 29 | 1 | 16 | 6 | 157 |
-| 360d | 2025-12-11 | 14 | 52 | 4 | 34 | 9 | 225 |
-| last720d | 2024-12-16 | 36 | 105 | 4 | 106 | 26 | 440 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-09 | 1 | 3 | 0 | 2 | 1 | 29 |
+| 90d | 2026-09-09 | 3 | 5 | 0 | 4 | 3 | 64 |
+| last180d | 2026-06-11 | 7 | 30 | 0 | 16 | 6 | 163 |
+| 360d | 2025-12-13 | 14 | 51 | 3 | 34 | 9 | 228 |
+| last720d | 2024-12-18 | 36 | 105 | 3 | 105 | 26 | 450 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:38:56Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:47:01Z._
