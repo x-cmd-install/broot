@@ -30,9 +30,9 @@ x install broot
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install broot
 
 ## 流行度
 
-- **Star**: 13,296 · **Fork**: 342 · **开放 issue**: 837 · **贡献者**: 128
+- **Star**: 13,299 · **Fork**: 344 · **开放 issue**: 837 · **贡献者**: 128
 
 ## 累计统计
 
@@ -58,18 +58,35 @@ x install broot
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 0 | 3 | 0 | 22 |
-| last60d | 2026-10-22 | 2 | 1 | 0 | 4 | 0 | 32 |
-| 90d | 2026-09-22 | 4 | 5 | 0 | 7 | 3 | 66 |
-| last180d | 2026-06-24 | 8 | 29 | 0 | 19 | 6 | 163 |
-| 360d | 2025-12-26 | 15 | 50 | 3 | 37 | 8 | 229 |
-| last720d | 2024-12-31 | 36 | 104 | 3 | 105 | 24 | 458 |
+| 30d | 2026-11-22 | 1 | 1 | 0 | 3 | 0 | 22 |
+| last60d | 2026-10-23 | 2 | 1 | 0 | 4 | 0 | 32 |
+| 90d | 2026-09-23 | 4 | 5 | 0 | 7 | 3 | 66 |
+| last180d | 2026-06-25 | 8 | 29 | 0 | 19 | 6 | 163 |
+| 360d | 2025-12-27 | 15 | 50 | 3 | 37 | 8 | 229 |
+| last720d | 2025-01-01 | 36 | 104 | 3 | 105 | 24 | 455 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [broot_1.63.0.zip](https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip) | 66.0 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/broot) 上共有 **109** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**81** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.60.2` | ⚠️ outdated |
+| Debian 14 | `1.60.2` | ⚠️ outdated |
+| Debian 13 | `1.46.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.55.0` | ⚠️ outdated |
+| Arch | `1.63.0` | ✅ latest |
+| Homebrew | `1.63.0` | ✅ latest |
+| Nix unstable | `1.61.0` | ⚠️ outdated |
+| Void | `1.56.2` | ⚠️ outdated |
+| Alpine edge | `1.62.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.62.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +97,4 @@ broot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:42:43Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:09:47Z._
