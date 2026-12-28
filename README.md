@@ -14,11 +14,11 @@ x install broot
 
 ## Code insight
 
-Total: **39,961** lines of code across **273** files in the top 5 languages.
+Total: **40,140** lines of code across **273** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 37,543 | 1,044 | 2,053 | 247 |
+| Rust | 37,722 | 1,045 | 2,058 | 247 |
 | Css | 777 | 12 | 43 | 3 |
 | Sh | 697 | 228 | 99 | 11 |
 | JavaScript | 440 | 11 | 13 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.63.0` (2026-12-12)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 13,302 · **Forks**: 344 · **Open issues**: 838 · **Contributors**: 128
+- **Stars**: 13,305 · **Forks**: 344 · **Open issues**: 838 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 229 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 92 · **Commits**: 2205
+- **Releases**: 229 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 92 · **Commits**: 2210
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 1 | 0 | 3 | 1 | 31 |
-| last60d | 2026-10-28 | 2 | 1 | 0 | 4 | 1 | 41 |
-| 90d | 2026-09-28 | 3 | 4 | 0 | 6 | 4 | 75 |
-| last180d | 2026-06-30 | 8 | 29 | 0 | 19 | 7 | 172 |
-| 360d | 2026-01-01 | 15 | 50 | 3 | 37 | 9 | 238 |
-| last720d | 2025-01-06 | 34 | 104 | 3 | 103 | 25 | 460 |
+| 30d | 2026-11-28 | 1 | 1 | 0 | 3 | 1 | 34 |
+| last60d | 2026-10-29 | 2 | 1 | 0 | 4 | 1 | 43 |
+| 90d | 2026-09-29 | 3 | 4 | 0 | 6 | 4 | 71 |
+| last180d | 2026-07-01 | 8 | 29 | 0 | 18 | 7 | 175 |
+| 360d | 2026-01-02 | 15 | 50 | 3 | 37 | 9 | 242 |
+| last720d | 2025-01-07 | 34 | 104 | 3 | 103 | 25 | 465 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:47:35Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:37:57Z._
