@@ -42,34 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.63.0` (2026-12-12)
-- **Last commit**: 2026-12-27
-- **Assets in release**: 1
+- **Latest**: `v1.64.0` (2026-12-31)
+- **Last commit**: 2026-12-31
+- **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 13,314 · **Forks**: 344 · **Open issues**: 838 · **Contributors**: 128
+- **Stars**: 13,315 · **Forks**: 344 · **Open issues**: 838 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 229 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 92 · **Commits**: 2210
+- **Releases**: 230 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 92 · **Commits**: 2211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 0 | 3 | 1 | 34 |
-| last60d | 2026-11-01 | 2 | 1 | 0 | 4 | 1 | 43 |
-| 90d | 2026-10-02 | 3 | 4 | 0 | 6 | 3 | 71 |
-| last180d | 2026-07-04 | 8 | 28 | 0 | 17 | 7 | 175 |
-| 360d | 2026-01-05 | 15 | 50 | 3 | 37 | 9 | 242 |
-| last720d | 2025-01-10 | 34 | 102 | 3 | 102 | 25 | 465 |
+| 30d | 2026-12-02 | 2 | 1 | 0 | 3 | 1 | 35 |
+| last60d | 2026-11-02 | 2 | 1 | 0 | 4 | 1 | 44 |
+| 90d | 2026-10-03 | 4 | 4 | 0 | 6 | 2 | 72 |
+| last180d | 2026-07-05 | 9 | 28 | 0 | 16 | 7 | 176 |
+| 360d | 2026-01-06 | 16 | 50 | 3 | 37 | 9 | 243 |
+| last720d | 2025-01-11 | 35 | 102 | 3 | 101 | 25 | 464 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [broot_1.63.0.zip](https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip) | 66.0 MiB | `other` |
+| [broot-v1.64.0-aarch64-apple-darwin.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-apple-darwin.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [broot-v1.64.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-unknown-linux-gnu.tar.gz) | 6.7 MiB | `native/linux/arm64/glibc` |
+| [broot-v1.64.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-unknown-linux-musl.tar.gz) | 6.7 MiB | `native/linux/arm64/musl` |
+| [broot-v1.64.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-armv7-unknown-linux-gnueabihf.tar.gz) | 7.0 MiB | `native/linux/arm/glibc` |
+| [broot-v1.64.0-armv7-unknown-linux-musleabi.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-armv7-unknown-linux-musleabi.tar.gz) | 6.8 MiB | `native/linux/arm/musl` |
+| [broot-v1.64.0-x86_64-linux-android.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-linux-android.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [broot-v1.64.0-x86_64-pc-windows-gnu.zip](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-pc-windows-gnu.zip) | 6.9 MiB | `native/win/x64` |
+| [broot-v1.64.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-unknown-linux-gnu.tar.gz) | 7.3 MiB | `native/linux/x64/glibc` |
+| [broot-v1.64.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-unknown-linux-musl.tar.gz) | 7.2 MiB | `native/linux/x64/musl` |
+| [broot_1.64.0.zip](https://github.com/Canop/broot/releases/download/v1.64.0/broot_1.64.0.zip) | 62.1 MiB | `other` |
+| [sha256sums](https://github.com/Canop/broot/releases/download/v1.64.0/sha256sums) | 1.1 KiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +90,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:24:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:57:07Z._

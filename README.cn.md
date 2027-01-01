@@ -42,34 +42,44 @@ x install broot
 
 ## 发布
 
-- **最新版本**: `v1.63.0` (2026-12-12)
-- **最近提交**: 2026-12-27
-- **Release 含资产**: 1 个
+- **最新版本**: `v1.64.0` (2026-12-31)
+- **最近提交**: 2026-12-31
+- **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 13,314 · **Fork**: 344 · **开放 issue**: 838 · **贡献者**: 128
+- **Star**: 13,315 · **Fork**: 344 · **开放 issue**: 838 · **贡献者**: 128
 
 ## 累计统计
 
-- **发布数**: 229 · **已合并 PR**: 293 · **开放 PR**: 7 · **已关闭 issue**: 746 · **开放 issue**: 92 · **提交数**: 2210
+- **发布数**: 230 · **已合并 PR**: 293 · **开放 PR**: 7 · **已关闭 issue**: 746 · **开放 issue**: 92 · **提交数**: 2211
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 0 | 3 | 1 | 34 |
-| last60d | 2026-11-01 | 2 | 1 | 0 | 4 | 1 | 43 |
-| 90d | 2026-10-02 | 3 | 4 | 0 | 6 | 3 | 71 |
-| last180d | 2026-07-04 | 8 | 28 | 0 | 17 | 7 | 175 |
-| 360d | 2026-01-05 | 15 | 50 | 3 | 37 | 9 | 242 |
-| last720d | 2025-01-10 | 34 | 102 | 3 | 102 | 25 | 465 |
+| 30d | 2026-12-02 | 2 | 1 | 0 | 3 | 1 | 35 |
+| last60d | 2026-11-02 | 2 | 1 | 0 | 4 | 1 | 44 |
+| 90d | 2026-10-03 | 4 | 4 | 0 | 6 | 2 | 72 |
+| last180d | 2026-07-05 | 9 | 28 | 0 | 16 | 7 | 176 |
+| 360d | 2026-01-06 | 16 | 50 | 3 | 37 | 9 | 243 |
+| last720d | 2025-01-11 | 35 | 102 | 3 | 101 | 25 | 464 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [broot_1.63.0.zip](https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip) | 66.0 MiB | `other` |
+| [broot-v1.64.0-aarch64-apple-darwin.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-apple-darwin.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [broot-v1.64.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-unknown-linux-gnu.tar.gz) | 6.7 MiB | `native/linux/arm64/glibc` |
+| [broot-v1.64.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-unknown-linux-musl.tar.gz) | 6.7 MiB | `native/linux/arm64/musl` |
+| [broot-v1.64.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-armv7-unknown-linux-gnueabihf.tar.gz) | 7.0 MiB | `native/linux/arm/glibc` |
+| [broot-v1.64.0-armv7-unknown-linux-musleabi.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-armv7-unknown-linux-musleabi.tar.gz) | 6.8 MiB | `native/linux/arm/musl` |
+| [broot-v1.64.0-x86_64-linux-android.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-linux-android.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [broot-v1.64.0-x86_64-pc-windows-gnu.zip](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-pc-windows-gnu.zip) | 6.9 MiB | `native/win/x64` |
+| [broot-v1.64.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-unknown-linux-gnu.tar.gz) | 7.3 MiB | `native/linux/x64/glibc` |
+| [broot-v1.64.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-unknown-linux-musl.tar.gz) | 7.2 MiB | `native/linux/x64/musl` |
+| [broot_1.64.0.zip](https://github.com/Canop/broot/releases/download/v1.64.0/broot_1.64.0.zip) | 62.1 MiB | `other` |
+| [sha256sums](https://github.com/Canop/broot/releases/download/v1.64.0/sha256sums) | 1.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +90,4 @@ broot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:24:44Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:57:07Z._
