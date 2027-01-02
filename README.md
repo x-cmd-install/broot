@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,315 · **Forks**: 344 · **Open issues**: 838 · **Contributors**: 128
+- **Stars**: 13,316 · **Forks**: 345 · **Open issues**: 839 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 230 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 92 · **Commits**: 2211
+- **Releases**: 230 · **Merged PRs**: 293 · **Open PRs**: 7 · **Closed issues**: 746 · **Open issues**: 93 · **Commits**: 2211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 1 | 0 | 3 | 1 | 35 |
-| last60d | 2026-11-02 | 2 | 1 | 0 | 4 | 1 | 44 |
-| 90d | 2026-10-03 | 4 | 4 | 0 | 6 | 2 | 72 |
-| last180d | 2026-07-05 | 9 | 28 | 0 | 16 | 7 | 176 |
-| 360d | 2026-01-06 | 16 | 50 | 3 | 37 | 9 | 243 |
-| last720d | 2025-01-11 | 35 | 102 | 3 | 101 | 25 | 464 |
+| 30d | 2026-12-03 | 2 | 1 | 0 | 3 | 2 | 35 |
+| last60d | 2026-11-03 | 2 | 1 | 0 | 4 | 2 | 44 |
+| 90d | 2026-10-04 | 3 | 4 | 0 | 6 | 3 | 72 |
+| last180d | 2026-07-06 | 9 | 28 | 0 | 15 | 8 | 176 |
+| 360d | 2026-01-07 | 16 | 50 | 3 | 37 | 10 | 243 |
+| last720d | 2025-01-12 | 35 | 102 | 3 | 101 | 26 | 464 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for broot lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:57:07Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:20:10Z._
